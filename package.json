@@ -1,0 +1,29 @@
+{
+  "name": "box-timer",
+  "version": "0.0.1",
+  "description": "A Boxer Timer APP built with Svelte, PWA and Web Tech",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevCarlosAugusto/box-timer.git"
+  },
+  "keywords": [
+    "boxer",
+    "box",
+    "timer",
+    "svelte",
+    "pwa",
+    "app",
+    "Web",
+    "App"
+  ],
+  "author": "Carlos Augusto Developer",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/DevCarlosAugusto/box-timer/issues"
+  },
+  "homepage": "https://github.com/DevCarlosAugusto/box-timer#readme"
+}
